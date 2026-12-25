@@ -1,0 +1,7 @@
+﻿text,letterColor,corrAns,congruent
+빨강,red,1,1
+녹색,green,2,1
+파랑,blue,3,1
+빨강,blue,3,0
+녹색,red,1,0
+파랑,green,2,0

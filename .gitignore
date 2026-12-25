@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json
+*_lastrun.py
+
+# 참가자 데이터와 보고서는 저장소에 올리지 않는다
+data/
+*.docx
+*.xlsx

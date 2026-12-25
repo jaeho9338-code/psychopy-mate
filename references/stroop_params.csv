@@ -1,0 +1,5 @@
+param,value
+iti_sec,0.8
+stim_duration_sec,2.5
+n_reps,5
+feedback_duration_sec,0.6
